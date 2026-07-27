@@ -1,0 +1,188 @@
+[0m16:52:31.616326 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259502A4980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002594DB88F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025952A7BD90>]}
+
+
+============================== 16:52:31.621335 | 43dc10d2-b5b3-48d6-97c1-e85486053b05 ==============================
+[0m16:52:31.621335 [info ] [MainThread]: Running with dbt=1.12.0
+[0m16:52:31.621898 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Projects\\data engineer lab 2.0 test task', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt deps', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Projects\\data engineer lab 2.0 test task\\logs'}
+[0m16:52:31.773226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '43dc10d2-b5b3-48d6-97c1-e85486053b05', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025952935810>]}
+[0m16:52:31.795017 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m16:52:31.795964 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m16:52:31.796629 [debug] [MainThread]: Command `dbt deps` succeeded at 16:52:31.796536 after 0.32 seconds
+[0m16:52:31.796923 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000259500F6250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025952D199D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002595288F550>]}
+[0m16:52:31.797220 [debug] [MainThread]: Flushing usage events
+[0m16:52:32.636940 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:52:54.444038 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A82CE0CAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A82A788F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A82F663890>]}
+
+
+============================== 16:52:54.447581 | dc633dd4-9a7d-4f6a-b8ab-200eff3d4461 ==============================
+[0m16:52:54.447581 [info ] [MainThread]: Running with dbt=1.12.0
+[0m16:52:54.448215 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Projects\\data engineer lab 2.0 test task\\logs'}
+[0m16:52:54.604531 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'dc633dd4-9a7d-4f6a-b8ab-200eff3d4461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A82F734D60>]}
+[0m16:52:54.660684 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'dc633dd4-9a7d-4f6a-b8ab-200eff3d4461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A82CE4EE00>]}
+[0m16:52:54.662110 [info ] [MainThread]: Registered adapter: clickhouse=1.9.3
+[0m16:52:54.901684 [debug] [MainThread]: checksum: 8fa19993fce547e6797e469e5da3d300fec4a188d74603721717963b83723c2e, vars: {}, profile: clickhouse_profile, target: dev, version: 1.12.0
+[0m16:52:54.902565 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m16:52:54.903045 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'dc633dd4-9a7d-4f6a-b8ab-200eff3d4461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A82F739650>]}
+[0m16:52:56.925086 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'dc633dd4-9a7d-4f6a-b8ab-200eff3d4461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A8301A9B80>]}
+[0m16:52:56.984330 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projects\data engineer lab 2.0 test task\target\manifest.json
+[0m16:52:56.987528 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projects\data engineer lab 2.0 test task\target\semantic_manifest.json
+[0m16:52:57.009455 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Projects\data engineer lab 2.0 test task\target\osi_document.json
+[0m16:52:57.019767 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'dc633dd4-9a7d-4f6a-b8ab-200eff3d4461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A830627A10>]}
+[0m16:52:57.020257 [info ] [MainThread]: Found 1 model, 521 macros
+[0m16:52:57.020619 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'dc633dd4-9a7d-4f6a-b8ab-200eff3d4461', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A83069A5B0>]}
+[0m16:52:57.022126 [info ] [MainThread]: 
+[0m16:52:57.022537 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m16:52:57.022910 [info ] [MainThread]: 
+[0m16:52:57.023473 [debug] [MainThread]: Acquiring new clickhouse connection 'master'
+[0m16:52:57.024300 [debug] [ThreadPool]: Acquiring new clickhouse connection 'list_'
+[0m16:52:57.030998 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:52:57.241076 [debug] [ThreadPool]: dbt_clickhouse adapter: Error running SQL: macro list_schemas
+[0m16:52:57.241935 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:52:57.242202 [debug] [MainThread]: Connection 'list_' was left open.
+[0m16:52:57.242439 [debug] [MainThread]: On list_: No close available on handle
+[0m16:52:57.242679 [info ] [MainThread]: 
+[0m16:52:57.243044 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 0.22 seconds (0.22s).
+[0m16:52:57.243722 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Database Error
+  Code: 516.
+  DB::Exception: default: Authentication failed: password is incorrect, or there is no user with such name
+  
+  If you use ClickHouse Cloud, the password can be reset at https://clickhouse.cloud/
+  on the settings page for the corresponding service.
+  
+  If you have installed ClickHouse and forgot password you can reset it in the configuration file.
+  The password for default user is typically located at /etc/clickhouse-server/users.d/default-password.xml
+  and deleting this file will reset the password.
+  See also /etc/clickhouse-server/users.xml on the server where ClickHouse is installed.
+  
+  . Stack trace:
+  
+  0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000001655efaa
+  1. DB::Exception::Exception(String&&, int, String, bool) @ 0x000000001018ffd2
+  2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x000000001018f846
+  3. DB::AccessControl::authenticate(DB::Credentials const&, Poco::Net::IPAddress const&, DB::ClientInfo const&) const @ 0x0000000019c659d6
+  4. DB::Session::authenticate(DB::Credentials const&, Poco::Net::SocketAddress const&, std::optional<Poco::Net::SocketAddress> const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001b561fbf
+  5. DB::Session::authenticate(String const&, String const&, Poco::Net::SocketAddress const&, std::optional<Poco::Net::SocketAddress> const&, std::vector<String, std::allocator<String>> const&) @ 0x000000001b56143f
+  6. DB::TCPHandler::receiveHello() @ 0x000000001d1a82ca
+  7. DB::TCPHandler::runImpl() @ 0x000000001d193f57
+  8. DB::TCPHandler::run() @ 0x000000001d1bfd64
+  9. Poco::Net::TCPServerConnection::start() @ 0x0000000022d9c547
+  10. Poco::Net::TCPServerDispatcher::run() @ 0x0000000022d9ca42
+  11. Poco::PooledThread::run() @ 0x0000000022d5e99c
+  12. Poco::ThreadImpl::runnableEntry(void*) @ 0x0000000022d5cecf
+  13. ? @ 0x0000000000094ac3
+  14. clone @ 0x0000000000125a84
+  
+[0m16:52:57.244614 [debug] [MainThread]: Command `dbt run` failed at 16:52:57.244526 after 2.93 seconds
+[0m16:52:57.244921 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A8305F0DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A83266D860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A83266D910>]}
+[0m16:52:57.245220 [debug] [MainThread]: Flushing usage events
+[0m16:52:57.941788 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:59:17.158533 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DC7ECAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DA0D8F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DF043890>]}
+
+
+============================== 16:59:17.162285 | 08910d2b-e2c4-4216-8a49-d1a23bb80021 ==============================
+[0m16:59:17.162285 [info ] [MainThread]: Running with dbt=1.12.0
+[0m16:59:17.162913 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Projects\\data engineer lab 2.0 test task\\logs'}
+[0m16:59:17.321121 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '08910d2b-e2c4-4216-8a49-d1a23bb80021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DF114D60>]}
+[0m16:59:17.381521 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '08910d2b-e2c4-4216-8a49-d1a23bb80021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DC82EE00>]}
+[0m16:59:17.383246 [info ] [MainThread]: Registered adapter: clickhouse=1.9.3
+[0m16:59:17.593125 [debug] [MainThread]: checksum: 8fa19993fce547e6797e469e5da3d300fec4a188d74603721717963b83723c2e, vars: {}, profile: clickhouse_profile, target: dev, version: 1.12.0
+[0m16:59:17.679713 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m16:59:17.680121 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m16:59:17.680354 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m16:59:17.688446 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '08910d2b-e2c4-4216-8a49-d1a23bb80021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DF119450>]}
+[0m16:59:17.761122 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projects\data engineer lab 2.0 test task\target\manifest.json
+[0m16:59:17.764111 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projects\data engineer lab 2.0 test task\target\semantic_manifest.json
+[0m16:59:17.787182 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Projects\data engineer lab 2.0 test task\target\osi_document.json
+[0m16:59:17.819418 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '08910d2b-e2c4-4216-8a49-d1a23bb80021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DF6CAF30>]}
+[0m16:59:17.819852 [info ] [MainThread]: Found 1 model, 521 macros
+[0m16:59:17.820190 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '08910d2b-e2c4-4216-8a49-d1a23bb80021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DF8C5C50>]}
+[0m16:59:17.821769 [info ] [MainThread]: 
+[0m16:59:17.822153 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m16:59:17.822460 [info ] [MainThread]: 
+[0m16:59:17.822948 [debug] [MainThread]: Acquiring new clickhouse connection 'master'
+[0m16:59:17.823805 [debug] [ThreadPool]: Acquiring new clickhouse connection 'list_'
+[0m16:59:17.832585 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:59:18.436524 [debug] [ThreadPool]: dbt_clickhouse adapter: On list_: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "clickhouse_profile", "target_name": "dev", "connection_name": "list_"} */
+
+    select name from system.databases
+  ...
+[0m16:59:18.481164 [debug] [ThreadPool]: dbt_clickhouse adapter: SQL status: OK in 0.04 seconds
+[0m16:59:21.225671 [debug] [ThreadPool]: Acquiring new clickhouse connection 'list__analytics'
+[0m16:59:21.230448 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:59:21.710253 [debug] [ThreadPool]: dbt_clickhouse adapter: On list__analytics: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "clickhouse_profile", "target_name": "dev", "connection_name": "list__analytics"} */
+select
+      t.name as name,
+      t.database as schema,
+      multiIf(
+        engine in ('MaterializedView', 'View'), 'view',
+        engine = 'Dictionary', 'dictionary',
+        'table'
+      ) as type,
+      db.engine as db_engine,0 as is_on_cluster
+          from system.tables as t join system.databases as db on t.database = db.name
+        where schema = 'analytics'
+      
+
+  ...
+[0m16:59:21.767664 [debug] [ThreadPool]: dbt_clickhouse adapter: SQL status: OK in 0.06 seconds
+[0m16:59:21.769711 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '08910d2b-e2c4-4216-8a49-d1a23bb80021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165E15DD7E0>]}
+[0m16:59:21.797560 [debug] [Thread-1 (]: Began running node model.data_engineer_lab.people_summary
+[0m16:59:21.798087 [info ] [Thread-1 (]: 1 of 1 START sql view model `analytics`.`people_summary` ....................... [RUN]
+[0m16:59:21.798851 [debug] [Thread-1 (]: Acquiring new clickhouse connection 'model.data_engineer_lab.people_summary'
+[0m16:59:21.799298 [debug] [Thread-1 (]: Began compiling node model.data_engineer_lab.people_summary
+[0m16:59:21.803788 [debug] [Thread-1 (]: Writing injected SQL for node "model.data_engineer_lab.people_summary"
+[0m16:59:21.805561 [debug] [Thread-1 (]: Began executing node model.data_engineer_lab.people_summary
+[0m16:59:21.820251 [debug] [Thread-1 (]: Creating new relation people_summary
+[0m16:59:21.830936 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m16:59:22.310354 [debug] [Thread-1 (]: Writing runtime sql for node "model.data_engineer_lab.people_summary"
+[0m16:59:22.312503 [debug] [Thread-1 (]: dbt_clickhouse adapter: On model.data_engineer_lab.people_summary: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "clickhouse_profile", "target_name": "dev", "node_id": "model.data_engineer_lab.people_summary"} */
+
+
+  create or replace view `analytics`.`people_summary` 
+  
+    
+  
+  
+    
+    
+  as (
+    SELECT
+    craft,
+    count(*) AS people_count,
+    max(_inserted_at) AS last_inserted_at
+FROM analytics.people
+GROUP BY craft
+    
+  )
+      
+      
+                    -- end_of_sql
+                    
+                    ...
+[0m16:59:22.363486 [debug] [Thread-1 (]: dbt_clickhouse adapter: SQL status: OK in 0.05 seconds
+[0m16:59:22.380201 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '08910d2b-e2c4-4216-8a49-d1a23bb80021', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165E15B5A90>]}
+[0m16:59:22.380859 [info ] [Thread-1 (]: 1 of 1 OK created sql view model `analytics`.`people_summary` .................. [[32mOK[0m in 0.58s]
+[0m16:59:22.381659 [debug] [Thread-1 (]: Finished running node model.data_engineer_lab.people_summary
+[0m16:59:22.382910 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:59:22.383177 [debug] [MainThread]: Connection 'list_' was left open.
+[0m16:59:22.383416 [debug] [MainThread]: On list_: Close
+[0m16:59:22.383807 [debug] [MainThread]: Connection 'list__analytics' was left open.
+[0m16:59:22.384057 [debug] [MainThread]: On list__analytics: Close
+[0m16:59:22.384456 [debug] [MainThread]: Connection 'model.data_engineer_lab.people_summary' was left open.
+[0m16:59:22.384723 [debug] [MainThread]: On model.data_engineer_lab.people_summary: Close
+[0m16:59:22.385271 [info ] [MainThread]: 
+[0m16:59:22.385761 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 4.56 seconds (4.56s).
+[0m16:59:22.386535 [debug] [MainThread]: Command end result
+[0m16:59:22.413661 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Projects\data engineer lab 2.0 test task\target\manifest.json
+[0m16:59:22.416458 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Projects\data engineer lab 2.0 test task\target\semantic_manifest.json
+[0m16:59:22.419304 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Projects\data engineer lab 2.0 test task\target\osi_document.json
+[0m16:59:22.425050 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Projects\data engineer lab 2.0 test task\target\run_results.json
+[0m16:59:22.425373 [info ] [MainThread]: 
+[0m16:59:22.425842 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m16:59:22.426235 [info ] [MainThread]: 
+[0m16:59:22.426602 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m16:59:22.427398 [debug] [MainThread]: Command `dbt run` succeeded at 16:59:22.427311 after 5.40 seconds
+[0m16:59:22.427702 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165E1769D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165D8CFDBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000165DC7BF070>]}
+[0m16:59:22.427994 [debug] [MainThread]: Flushing usage events
+[0m16:59:23.177653 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,7 @@
+name: 'data_engineer_lab'
+version: '1.0.0'
+profile: 'clickhouse_profile'
+config-version: 2
+models:
+  data_engineer_lab:
+    +materialized: view

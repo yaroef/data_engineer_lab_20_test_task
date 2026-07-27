@@ -1,0 +1,12 @@
+clickhouse_profile:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      schema: analytics
+      host: localhost
+      port: 9000
+      user: default
+      password: "password123"
+      secure: false
+      threads: 1
